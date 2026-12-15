@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Youth service corps · Kalihi Ahupuaʻa Management Association</title>
+<meta name="description" content="Kalihi Ahupuaʻa Management Association: community restoration of loʻi kalo, Kalihi Stream and the uplands of Kalihi Valley.">
+<link rel="stylesheet" href="/kama/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="/kama/">Kalihi Ahupuaʻa Management Association</a>
+<nav>
+<a href="/kama/">Loʻi progress</a>
+<a href="/kama/youth-corps/" aria-current="page">Youth corps</a>
+<a href="/kama/workdays/">Stream workdays</a>
+</nav>
+</div></header>
+<main><div class="wrap">
+<h1>Youth service corps</h1>
+<p class="lede">Young people from Kalihi learn to restore loʻi, care for Kalihi Stream, and manage the uplands alongside kūpuna and practitioners.</p>
+<p>Fill out this form and a coordinator will contact you. Participants under 18 need a parent or guardian's permission.</p>
+
+<form name="youth-corps" method="POST" action="/kama/thanks/" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="youth-corps">
+<p class="hidden"><label>Leave this empty: <input name="bot-field"></label></p>
+
+<fieldset><legend>Participant</legend>
+<label for="yc-name">Full name</label>
+<input id="yc-name" type="text" name="name" required autocomplete="name">
+<label for="yc-age">Age</label>
+<input id="yc-age" type="number" name="age" min="12" max="30" required>
+<p class="hint">Ages 12 to 24. Older applicants can join as mentors; note it below.</p>
+<label for="yc-school">School (if any)</label>
+<input id="yc-school" type="text" name="school">
+<label for="yc-email">Email</label>
+<input id="yc-email" type="email" name="email" required autocomplete="email">
+<label for="yc-phone">Phone</label>
+<input id="yc-phone" type="tel" name="phone" autocomplete="tel">
+</fieldset>
+
+<fieldset id="guardian"><legend>Parent or guardian (required if under 18)</legend>
+<label for="yc-gname">Parent or guardian name</label>
+<input id="yc-gname" type="text" name="guardian_name">
+<label for="yc-gphone">Parent or guardian phone</label>
+<input id="yc-gphone" type="tel" name="guardian_phone">
+<label for="yc-gemail">Parent or guardian email</label>
+<input id="yc-gemail" type="email" name="guardian_email">
+</fieldset>
+
+<fieldset><legend>Interests and availability</legend>
+<label class="check"><input type="checkbox" name="interests" value="loi"> Loʻi and kalo</label>
+<label class="check"><input type="checkbox" name="interests" value="stream"> Stream restoration</label>
+<label class="check"><input type="checkbox" name="interests" value="uplands"> Upland forest and invasive removal</label>
+<label class="check"><input type="checkbox" name="interests" value="data"> Monitoring, photos, and data</label>
+<label for="yc-avail">When are you available?</label>
+<select id="yc-avail" name="availability" required>
+<option value="">Choose one</option>
+<option>Weekdays after school</option>
+<option>Saturdays</option>
+<option>Summer program</option>
+<option>Flexible</option>
+</select>
+<label for="yc-notes">Anything else we should know?</label>
+<textarea id="yc-notes" name="notes" rows="3"></textarea>
+</fieldset>
+
+<button class="btn" type="submit">Submit sign-up</button>
+</form>
+<script>
+(function(){
+  var age=document.getElementById('yc-age');
+  var g=['yc-gname','yc-gphone'].map(function(id){return document.getElementById(id)});
+  function sync(){var minor=age.value!==''&&Number(age.value)<18;g.forEach(function(el){el.required=minor});}
+  age.addEventListener('input',sync);sync();
+})();
+</script>
+</div></main>
+<footer><div class="wrap">Kalihi Ahupuaʻa Management Association (KAMA) · Kalihi, Oʻahu</div></footer>
+</body>
+</html>

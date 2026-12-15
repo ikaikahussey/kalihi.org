@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stream workdays · Kalihi Ahupuaʻa Management Association</title>
+<meta name="description" content="Kalihi Ahupuaʻa Management Association: community restoration of loʻi kalo, Kalihi Stream and the uplands of Kalihi Valley.">
+<link rel="stylesheet" href="/kama/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="/kama/">Kalihi Ahupuaʻa Management Association</a>
+<nav>
+<a href="/kama/">Loʻi progress</a>
+<a href="/kama/youth-corps/">Youth corps</a>
+<a href="/kama/workdays/" aria-current="page">Stream workdays</a>
+</nav>
+</div></header>
+<main><div class="wrap">
+<h1>Stream workdays</h1>
+<p class="lede">Help clear invasive plants, remove trash, and restore the banks of Kalihi Stream. Tools, water, and guidance are provided.</p>
+<p>Wear closed-toe shoes you can get wet and muddy, long pants, and bring sun protection. Volunteers under 18 must come with an adult.</p>
+
+<form name="stream-workday" method="POST" action="/kama/thanks/" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="stream-workday">
+<p class="hidden"><label>Leave this empty: <input name="bot-field"></label></p>
+
+<label for="wd-date">Workday</label>
+<select id="wd-date" name="workday" required>
+<option value="">Choose a date</option>
+<option value="next-available">Next available workday</option>
+</select>
+<p class="hint" id="wd-detail"></p>
+
+<label for="wd-name">Full name</label>
+<input id="wd-name" type="text" name="name" required autocomplete="name">
+<label for="wd-email">Email</label>
+<input id="wd-email" type="email" name="email" required autocomplete="email">
+<label for="wd-phone">Phone</label>
+<input id="wd-phone" type="tel" name="phone" autocomplete="tel">
+<label for="wd-group">Number of people in your group (including you)</label>
+<input id="wd-group" type="number" name="group_size" min="1" max="50" value="1" required>
+<label for="wd-org">Organization or school (if coming as a group)</label>
+<input id="wd-org" type="text" name="organization">
+<label class="check"><input type="checkbox" name="minors_with_adult" value="yes"> Anyone under 18 in my group will be accompanied by a parent or guardian</label>
+<label class="check"><input type="checkbox" name="waiver" value="agreed" required> I understand stream work involves uneven ground, water, and hand tools, and I will follow the site lead's safety instructions.</label>
+
+<button class="btn" type="submit">Sign up</button>
+</form>
+<script src="/kama/workdays.js" defer></script>
+</div></main>
+<footer><div class="wrap">Kalihi Ahupuaʻa Management Association (KAMA) · Kalihi, Oʻahu</div></footer>
+</body>
+</html>

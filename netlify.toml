@@ -1,0 +1,15 @@
+# Static site, no build step. Everything under site/ is published as-is.
+[build]
+  publish = "site"
+  command = ""
+
+# Root of kalihi.org sends visitors to the KAMA section until a main site exists.
+[[redirects]]
+  from = "/"
+  to = "/kama/"
+  status = 302
+
+[[headers]]
+  for = "/kama/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=300"
