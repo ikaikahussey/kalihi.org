@@ -12,5 +12,9 @@ jobs:
         with:
           node-version: 22
       - run: npm test
-      - run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium
+      # Use the Google Chrome already on the runner image. `playwright install --with-deps`
+      # runs apt-get update, which fails on the image's packages.microsoft.com source.
+      - run: npm install --no-save playwright@1
       - run: npm run test:browser
+        env:
+          PW_CHANNEL: chrome
