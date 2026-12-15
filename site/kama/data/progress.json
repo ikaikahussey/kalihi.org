@@ -1,0 +1,18 @@
+{
+  "placeholder": true,
+  "updated": "2026-12-15",
+  "summary": "Pilot restoration of loʻi kalo in the back of Kalihi Valley.",
+  "metrics": [
+    { "label": "Loʻi restored", "value": 0, "goal": 6, "unit": "terraces" },
+    { "label": "Area cleared", "value": 0, "goal": 1.5, "unit": "acres" },
+    { "label": "Kalo huli planted", "value": 0, "goal": 2000, "unit": "huli" },
+    { "label": "Volunteer hours", "value": 0, "goal": 5000, "unit": "hours" }
+  ],
+  "milestones": [
+    { "date": "2027-01", "title": "Site survey and stream access agreement", "done": false },
+    { "date": "2027-03", "title": "Clear invasive growth from first terrace", "done": false },
+    { "date": "2027-06", "title": "Restore ʻauwai and first water flow", "done": false },
+    { "date": "2027-09", "title": "First kalo planting", "done": false }
+  ],
+  "updates": []
+}

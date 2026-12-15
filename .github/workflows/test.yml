@@ -1,0 +1,20 @@
+name: test
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      # Use the Google Chrome already on the runner image. `playwright install --with-deps`
+      # runs apt-get update, which fails on the image's packages.microsoft.com source.
+      - run: npm install --no-save playwright@1
+      - run: npm run test:browser
+        env:
+          PW_CHANNEL: chrome
